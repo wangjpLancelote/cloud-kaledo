@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "Vite Tailwind Extension",
+    "version": "1.0",
+    "description": "一个使用 Vite + Tailwind 构建的 Chrome 插件",
+    "icons": {
+      "16": "/extension.jpg",
+      "48": "/extension.jpg",
+      "128": "/extension.jpg"
+    },
+    "action": {
+      "default_popup": "src/storage/popup.html",
+      "default_icon": {
+        "16": "/extension.jpg",
+        "48": "/extension.jpg",
+        "128": "/extension.jpg"
+      }
+    },
+    "permissions": [
+      "tabs",
+      "activeTab",
+      "scripting"
+    ]
+  }
+  
